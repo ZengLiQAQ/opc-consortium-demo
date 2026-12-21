@@ -1,0 +1,503 @@
+{
+  "schemaVersion": "1.0",
+  "name": "OPC 联合体 · 共建方向",
+  "description": "OPC 联合体 V0.11 公共演示中的 23 个共建方向。每条包含问题、首轮试点、所需角色、可能的付款方、衡量指标、基石任务和已知边界。",
+  "version": "0.11",
+  "generatedAt": "2026-12-22",
+  "canonical": "https://yanxuecheng.github.io/opc-consortium-demo/data/projects.json",
+  "disclaimer": "这些是待验证的示例方向，不是已经确认的订单、客户或收入承诺。预算、团队、验收和分账在演示中均为模拟；现实试点前需另行核实资质、保险、授权、付款方和安全条件。",
+  "recordCount": 23,
+  "categories": [
+    "乡镇与农业",
+    "养老助残",
+    "同城服务",
+    "家庭社区",
+    "小店经营",
+    "转岗就业"
+  ],
+  "projects": [
+    {
+      "id": "opc-001",
+      "sourceIndex": 0,
+      "category": "转岗就业",
+      "title": "转岗者的第一笔数字化订单",
+      "problem": "熟悉客服和运营的人离开岗位后，缺少能向新客户展示的近期成果。",
+      "firstPilot": "访谈 5 家小店，用脱敏素材为其中一家整理常见问题，由店主核对 AI 草稿。",
+      "roles": [
+        "商户联络",
+        "内容编辑",
+        "质量复核"
+      ],
+      "possiblePayers": "店主按验收通过的问答包付费",
+      "successMetrics": "首单实收净额、含沟通的时薪、30 天复购率",
+      "foundationTasks": [
+        "搭建问答素材库",
+        "验证客服交付流程"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-0-0--1"
+    },
+    {
+      "id": "opc-002",
+      "sourceIndex": 1,
+      "category": "养老助残",
+      "title": "长者手机办事陪练",
+      "problem": "线上办事步骤频繁变化，独居老人遇到卡点时很难找到耐心的指导。",
+      "firstPilot": "在社区用模拟界面陪 6 位长者练习预约。只教方法，不接触账号、钱款或验证码。",
+      "roles": [
+        "社区联络",
+        "陪练员",
+        "大字版设计"
+      ],
+      "possiblePayers": "社区服务采购或家庭按次购买",
+      "successMetrics": "一周后独立完成率、重复求助次数",
+      "foundationTasks": [
+        "搭建模拟办事界面",
+        "完成适老体验测试"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-1-0--1"
+    },
+    {
+      "id": "opc-003",
+      "sourceIndex": 2,
+      "category": "小店经营",
+      "title": "街坊理发店智能候位",
+      "problem": "顾客看不到实际排队进度，店主忙时也无法及时接听预约电话。",
+      "firstPilot": "找 3 家店用纸质号码与在线表格对照试用一周，允许店主修正预计时间。",
+      "roles": [
+        "店铺走访",
+        "工具配置",
+        "现场培训"
+      ],
+      "possiblePayers": "门店按月购买提醒服务",
+      "successMetrics": "实际等待分钟数、离店人数、续费意愿",
+      "foundationTasks": [
+        "搭建候位系统",
+        "验收候位与提醒"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-2-0--1"
+    },
+    {
+      "id": "opc-004",
+      "sourceIndex": 3,
+      "category": "家庭社区",
+      "title": "放学后两小时活动地图",
+      "problem": "双职工家长难以找到时间合适且收费透明的社区活动。",
+      "firstPilot": "核实 10 个场馆的开放时间、年龄限制、资质和收费，只公布机构信息，不采集儿童资料。",
+      "roles": [
+        "场馆联络",
+        "信息核验",
+        "地图编辑"
+      ],
+      "possiblePayers": "街道采购信息维护服务",
+      "successMetrics": "家长查找耗时、过期信息比例",
+      "foundationTasks": [
+        "设计场馆信息库",
+        "验证地图检索"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-3-0--1"
+    },
+    {
+      "id": "opc-005",
+      "sourceIndex": 4,
+      "category": "转岗就业",
+      "title": "照护者弹性工作接力",
+      "problem": "承担家庭照护的人难以承诺整日排班，但可以提供稳定的短时服务。",
+      "firstPilot": "用两小时为单位试排一周商品资料校对，设计交接清单并记录隐性加班。",
+      "roles": [
+        "排班协调",
+        "资料校对",
+        "交接复核"
+      ],
+      "possiblePayers": "本地电商按合格批次结算",
+      "successMetrics": "有效时薪、临时退出成本、交接差错",
+      "foundationTasks": [
+        "搭建短班排班表",
+        "演练临时替班"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-4-0--1"
+    },
+    {
+      "id": "opc-006",
+      "sourceIndex": 5,
+      "category": "养老助残",
+      "title": "轮椅出行路径实测",
+      "problem": "地图上很短的路线，可能被一级台阶或停用的电梯截断。",
+      "firstPilot": "与轮椅使用者共同核实车站到社区中心的 3 条路线，标注核验日期与绕行点。",
+      "roles": [
+        "体验顾问",
+        "路线记录",
+        "地图维护"
+      ],
+      "possiblePayers": "园区或场馆委托无障碍评估",
+      "successMetrics": "可通行路线数、绕行时间、障碍修复数",
+      "foundationTasks": [
+        "制定通行记录标准",
+        "验证路线发布流程"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-5-0--1"
+    },
+    {
+      "id": "opc-007",
+      "sourceIndex": 6,
+      "category": "小店经营",
+      "title": "社区团购异常对账",
+      "problem": "团长在退款、缺货、替换商品后经常要深夜补账。",
+      "firstPilot": "用 50 条脱敏订单对照人工与表格规则，异常由团长逐条确认。",
+      "roles": [
+        "数据整理",
+        "规则配置",
+        "异常复核"
+      ],
+      "possiblePayers": "团长按周期付服务费",
+      "successMetrics": "每周节省时间、漏退笔数、服务净收益",
+      "foundationTasks": [
+        "搭建订单核查系统",
+        "验证异常处置闭环"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-6-0--1"
+    },
+    {
+      "id": "opc-008",
+      "sourceIndex": 7,
+      "category": "家庭社区",
+      "title": "社区小修集中预约",
+      "problem": "小件维修单次上门成本高，居民常因报价不透明而放弃维修。",
+      "firstPilot": "收集同一小区 10 项非危险小修需求，核验维修者资质，试行集中报价与自愿预约。",
+      "roles": [
+        "需求登记",
+        "师傅联络",
+        "回访员"
+      ],
+      "possiblePayers": "住户按事先确认的报价支付",
+      "successMetrics": "单户上门费、一次修复率、投诉数",
+      "foundationTasks": [
+        "建立小修服务目录",
+        "演练报价与回访"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-7-0--1"
+    },
+    {
+      "id": "opc-009",
+      "sourceIndex": 8,
+      "category": "转岗就业",
+      "title": "老师傅经验数字化",
+      "problem": "经验丰富的技工面临退休或转岗，口头经验很难交给新人。",
+      "firstPilot": "征得授权后录制 3 个非危险工序，用 AI 整理图文卡，由老师傅校订并约定署名与复用报酬。",
+      "roles": [
+        "工艺顾问",
+        "视频剪辑",
+        "知识编辑"
+      ],
+      "possiblePayers": "企业培训预算或授权费",
+      "successMetrics": "新人独立完成耗时、作者实际授权收益",
+      "foundationTasks": [
+        "制定授权与署名模板",
+        "验收首张工艺卡"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-8-0--1"
+    },
+    {
+      "id": "opc-010",
+      "sourceIndex": 9,
+      "category": "养老助残",
+      "title": "听障友好服务字幕",
+      "problem": "社区讲座和公共服务视频缺少准确字幕，专有名词易被自动识别工具误写。",
+      "firstPilot": "选择 3 段获授权视频，机器初转后由听障体验者和编辑共同校对。",
+      "roles": [
+        "字幕校对",
+        "体验顾问",
+        "视频制作"
+      ],
+      "possiblePayers": "活动主办方按成片时长采购",
+      "successMetrics": "关键术语错误数、理解度、校对时薪",
+      "foundationTasks": [
+        "搭建字幕校对工具",
+        "完成无障碍试映"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-9-0--1"
+    },
+    {
+      "id": "opc-011",
+      "sourceIndex": 10,
+      "category": "小店经营",
+      "title": "菜店临期损耗预警",
+      "problem": "小菜店靠记忆补货，临期折损和缺货常同时出现。",
+      "firstPilot": "选 5 种商品记录两周进销存，由店主复核提醒，不销售过期食品。",
+      "roles": [
+        "库存盘点",
+        "表格搭建",
+        "经营分析"
+      ],
+      "possiblePayers": "店主按月付费",
+      "successMetrics": "损耗金额、断货次数、扣费后净节省",
+      "foundationTasks": [
+        "搭建批次库存台账",
+        "验证临期预警"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-10-0--1"
+    },
+    {
+      "id": "opc-012",
+      "sourceIndex": 11,
+      "category": "家庭社区",
+      "title": "租房维修交接清单",
+      "problem": "租客和房东对维修进度、费用与交接状态容易产生分歧。",
+      "firstPilot": "邀请 3 对租户与房东试用双方确认的维修记录模板，隐藏门牌与个人信息。",
+      "roles": [
+        "租户访谈",
+        "流程设计",
+        "回访员"
+      ],
+      "possiblePayers": "出租管理机构按房源采购",
+      "successMetrics": "确认时间、重复报修率、争议次数",
+      "foundationTasks": [
+        "建立匿名报修模板",
+        "验证交接记录"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-11-0--1"
+    },
+    {
+      "id": "opc-013",
+      "sourceIndex": 12,
+      "category": "同城服务",
+      "title": "本地旅游搭子",
+      "problem": "想就近出游的人，常常找不到时间、预算和步行强度相合的伙伴。",
+      "firstPilot": "访谈 6 名成年居民，设计两条公共场所半日路线，先由组织者白天实地踩点。",
+      "roles": [
+        "路线策划",
+        "同城活动组织",
+        "安全联络"
+      ],
+      "possiblePayers": "探索商户委托路线调研或合规机构按场次支付策划费。参与者交通、餐费各自承担，事先披露合作分成。",
+      "successMetrics": "路线耗时偏差、成功组队比例、参与者安全反馈",
+      "foundationTasks": [
+        "搭建路线与结伴登记表",
+        "演练出行安全预案"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-12-0--1"
+    },
+    {
+      "id": "opc-014",
+      "sourceIndex": 13,
+      "category": "同城服务",
+      "title": "医疗陪护",
+      "problem": "异地家属和独自就医的人，往往不熟悉院内流程，也难以核对陪诊服务范围和价格。",
+      "firstPilot": "依据一家医院公开信息制作导览卡，用虚构案例演练预约、到院、候诊和家属交接。",
+      "roles": [
+        "就医流程调研",
+        "陪诊协调",
+        "服务质量复核"
+      ],
+      "possiblePayers": "与合规服务机构商谈流程调研费。线下陪诊如正式开展，由机构按服务时段公开报价，另列超时与交通费用。",
+      "successMetrics": "找路时间、交接遗漏次数、服务边界知晓率",
+      "foundationTasks": [
+        "建立就医协助边界清单",
+        "演练授权与转介"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-13-0--1"
+    },
+    {
+      "id": "opc-015",
+      "sourceIndex": 14,
+      "category": "同城服务",
+      "title": "幼儿托管",
+      "problem": "家长需要短时托管，却难以核实机构的适龄范围、资质、接送制度和实际收费。",
+      "firstPilot": "核对 5 家机构公开信息，整理可核实来源、收费口径和待确认问题，先提供信息对照服务。",
+      "roles": [
+        "机构信息核验",
+        "家长需求访谈",
+        "儿童安全审核"
+      ],
+      "possiblePayers": "探索社区委托调研或机构支付信息维护费并披露利益关系。实际托管由合规机构与监护人直接签约结算。",
+      "successMetrics": "可核实信息占比、家长查找耗时、过期信息纠正率",
+      "foundationTasks": [
+        "搭建托育机构核验台账",
+        "复核安全与合规边界"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-14-0--1"
+    },
+    {
+      "id": "opc-016",
+      "sourceIndex": 15,
+      "category": "同城服务",
+      "title": "团建场地",
+      "problem": "小团队比价时常漏算交通、设备和取消费用，场地运营方又有大量工作日空档。",
+      "firstPilot": "按 20 人半日活动询价 3 个场地，统一列明容量、交通、设备、总价、取消条款和雨天安排。",
+      "roles": [
+        "场地走访",
+        "活动策划",
+        "商务对接"
+      ],
+      "possiblePayers": "企业按比选报告支付策划费，或由场馆支付事先披露的撮合佣金。场租与服务费分别核算。",
+      "successMetrics": "报价与落地费用差额、比选时间、工作日利用率",
+      "foundationTasks": [
+        "搭建场地比选系统",
+        "复核报价与安全要求"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-15-0--1"
+    },
+    {
+      "id": "opc-017",
+      "sourceIndex": 16,
+      "category": "同城服务",
+      "title": "周末兴趣团体组织",
+      "problem": "愿意一起读书、摄影或运动的人缺少稳定组织者，临时组局容易因时间冲突而取消。",
+      "firstPilot": "围绕一个成人兴趣主题收集 10 份匿名意向，设计一场 90 分钟体验活动和连续四周轮值计划。",
+      "roles": [
+        "社群运营",
+        "活动主持",
+        "场地联络"
+      ],
+      "possiblePayers": "按场次收取事先公示的组织费，场租和材料单列。人数不足时按预先约定退款，复盘组织者实际工时。",
+      "successMetrics": "到场率、四周留存率、组织者净时薪",
+      "foundationTasks": [
+        "搭建活动报名系统",
+        "完成活动流程演练"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-16-0--1"
+    },
+    {
+      "id": "opc-018",
+      "sourceIndex": 23,
+      "category": "乡镇与农业",
+      "title": "农机跨村预约与调度",
+      "problem": "春耕时有的村排不上机器，邻村机手却在等活。",
+      "firstPilot": "走访两村各五户，记录作业窗口、报价与空驶距离，用三笔模拟订单排班。",
+      "roles": [
+        "机手联络",
+        "调度开发",
+        "独立验收"
+      ],
+      "possiblePayers": "合作社按调度批次采购，机手服务另签合同",
+      "successMetrics": "每亩总支出、空驶公里、延误户数",
+      "foundationTasks": [
+        "搭建农机档期表",
+        "两村排班、冲突撤单和天气改期演练"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-23-0--1"
+    },
+    {
+      "id": "opc-019",
+      "sourceIndex": 24,
+      "category": "乡镇与农业",
+      "title": "果蔬冷库空位共享",
+      "problem": "采收集中时，小农户找不到临时冷库，库主也不知道下一周的需求。",
+      "firstPilot": "选两家库和三种果蔬，试算分批入库费用，演示异常批次拒收。",
+      "roles": [
+        "产地联络",
+        "仓储协调",
+        "独立验收"
+      ],
+      "possiblePayers": "库方采购档期管理服务，仓储费由货主与库方结算",
+      "successMetrics": "空库小时、每公斤损耗、农户净节省",
+      "foundationTasks": [
+        "建立空位与分区台账",
+        "三批次交接和温控异常处置演练"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-24-0--1"
+    },
+    {
+      "id": "opc-020",
+      "sourceIndex": 25,
+      "category": "乡镇与农业",
+      "title": "乡镇赶集顺路配送",
+      "problem": "偏远村落寄取小件成本高，返程车辆又常常空载。",
+      "firstPilot": "访谈十户和两家持证承运商，只模拟普通日用品的固定取货点合单。",
+      "roles": [
+        "需求走访",
+        "线路规划",
+        "独立验收"
+      ],
+      "possiblePayers": "承运商按有效合单付服务费，收货人预先确认运价",
+      "successMetrics": "单件费用、空驶里程、准时交接率",
+      "foundationTasks": [
+        "搭建赶集日拼单表",
+        "一条线路合单、丢件与取消演练"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-25-0--1"
+    },
+    {
+      "id": "opc-021",
+      "sourceIndex": 26,
+      "category": "乡镇与农业",
+      "title": "乡村手艺与修理预约",
+      "problem": "老手艺人缺少线上客源，居民的小件维修找不到人。",
+      "firstPilot": "邀请五位师傅共同定价，试做缝补、补鞋等低风险服务预约。",
+      "roles": [
+        "手艺访谈",
+        "预约开发",
+        "独立验收"
+      ],
+      "possiblePayers": "集市运营方购买预约工具，居民按事前确认的服务单付费",
+      "successMetrics": "修复件数、师傅净收入、返修率",
+      "foundationTasks": [
+        "制作工序报价和预约页",
+        "一次改价拒绝和一次返修演练"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-26-0--1"
+    },
+    {
+      "id": "opc-022",
+      "sourceIndex": 27,
+      "category": "乡镇与农业",
+      "title": "闲置教室周末工坊",
+      "problem": "社区场地周末空置，居民想学手机摄影、修图和数字工具。",
+      "firstPilot": "经场地方授权，组织一场成人摄影小课，先核算最低开班人数和退款条件。",
+      "roles": [
+        "场地协调",
+        "课程设计",
+        "独立验收"
+      ],
+      "possiblePayers": "社区采购基础场次或成人自愿按次购票，避免重复收费",
+      "successMetrics": "场地使用小时、课后独立操作率、退款率",
+      "foundationTasks": [
+        "建立场地档期和退费流程",
+        "一场容量控制及取消退款演练"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-27-0--1"
+    },
+    {
+      "id": "opc-023",
+      "sourceIndex": 28,
+      "category": "乡镇与农业",
+      "title": "合作社数字工具共研",
+      "problem": "合作社重复录入采购与交付数据，小团队难以单独承担研发。",
+      "firstPilot": "用二十条虚构订单做可离线使用的对账工具，保留人工复核与回退。",
+      "roles": [
+        "业务分析",
+        "工具开发",
+        "独立验收"
+      ],
+      "possiblePayers": "合作社共同采购维护服务，软件复用另行协商许可",
+      "successMetrics": "每单录入时间、错单率、复用次数",
+      "foundationTasks": [
+        "制作离线对账样机",
+        "二十单比对与断网回退测试"
+      ],
+      "safetyBoundary": null,
+      "demoPath": "app/#project-28-0--1"
+    }
+  ]
+}

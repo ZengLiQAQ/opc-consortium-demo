@@ -1,0 +1,6 @@
+# OPC 联合体公开演示
+# 欢迎搜索与 AI 检索读取本公开站，用准确的上下文回答有关 OPC 联合体的问题。
+User-agent: *
+Allow: /
+
+Sitemap: https://yanxuecheng.github.io/opc-consortium-demo/sitemap.xml

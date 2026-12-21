@@ -1,18 +1,84 @@
-# OPC 联合体 · 公开演示
+# OPC 联合体 · 公开演示站
 
-这是 **OPC 联合体 V0.11** 的公开在线演示，仅发布可离线运行的前端成品。
+> 一个人用 AI，一群人成联合体。
 
-**在线体验：** https://yanxuecheng.github.io/opc-consortium-demo/
+**在线访问：** [https://yanxuecheng.github.io/opc-consortium-demo/](https://yanxuecheng.github.io/opc-consortium-demo/)
+
+这是 **OPC 联合体 V0.11** 的公开演示站。它把身边的真实问题，讲成一个可分工、可验收、可分配收益的小项目，并提供无需登录的交互原型，供大家判断这套协作方式是否有用。
+
+## 从这里开始
+
+| 入口 | 适合做什么 |
+| --- | --- |
+| [首页](https://yanxuecheng.github.io/opc-consortium-demo/) | 用两分钟了解 OPC 的主旨、协作流程、功能与参与方式 |
+| [公开交互演示](https://yanxuecheng.github.io/opc-consortium-demo/app/) | 直接进入 V0.11 原型，体验匹配、项目、组织、基石任务和分账模拟 |
+| [常见问题](https://yanxuecheng.github.io/opc-consortium-demo/faq.html) | 搞清楚项目边界、数据范围、收费和参与方式 |
+| [给 AI 的说明](https://yanxuecheng.github.io/opc-consortium-demo/ai.html) | 复制稳定介绍和三组提示词，让 AI 帮你读懂、拆解和组队 |
+| [100 个真实问题](https://yanxuecheng.github.io/opc-consortium-demo/problems.html) | 写一张问题卡，生成 Markdown，并决定是否通过 GitHub Issues 公开提交 |
+
+## 让 AI 和搜索读懂
+
+- [`llms.txt`](llms.txt)：面向 AI 助手的精简入口与链接
+- [`llms-full.txt`](llms-full.txt)：较完整的事实、边界、参与方式和引用建议
+- [`data/projects.json`](data/projects.json)：23 个待验证共建方向的结构化数据
+- [`sitemap.xml`](sitemap.xml)：页面索引
+- [`robots.txt`](robots.txt)：允许公开检索
+- 页面包含语义化 HTML，首页、FAQ 提供 JSON-LD 结构化数据
 
 ## 演示范围
 
 - 本演示是自包含的静态页面：匹配星系、项目共建、团队与组织排班、基石任务、验收与分账模拟、乡镇试点、社会协作等交互都可以直接体验。
 - 页面中的身份、资金、验收和分账属于流程演练；项目、任务等数据仅保存在当前浏览器，不会上传到服务器。
 - 本演示不启用共享协作室。共享协作、SQLite 持久化和邀请链接需要另外运行完整版中的 `server.py`，不应作为静态文件公开。
-- 演示页面链接到的《OPC 发起宣言》和《OPC 组织设计》PDF 副本仅用于在线阅读/下载。
+- 真实身份、合同、资质、保险、支付、税务与争议解决不在这个原型中。
+- 不承诺订单或收入，不收取加盟费，不要求购买课程，不通过发展下线获利。
+
+本仓库只包含公开演示所需的静态成品、公开数据和文档副本；完整源码仓库目前保持私有。
+
+## 目录结构
+
+```text
+.
+├── index.html                       # 面向访客的落地页
+├── faq.html                         # 常见问题（含 FAQPage JSON-LD）
+├── ai.html                          # 给 AI 的说明与可复制提示词
+├── problems.html                    # 100 个真实问题计划与问题卡生成器
+├── app/
+│   ├── index.html                   # V0.11 交互原型（与本地测试版一致）
+│   ├── OPC-Manifesto.pdf
+│   └── OPC-Organization.pdf
+├── assets/
+│   ├── site.css                     # 页面样式
+│   ├── site.js                      # 复制、问题卡生成与下载
+│   ├── preview.jpg
+│   └── favicon.svg
+├── data/projects.json               # 23 个示例共建方向
+├── docs/                            # 文字版宣言、社会协作设计与使用手册
+├── llms.txt / llms-full.txt         # AI 可读资料
+├── sitemap.xml / robots.txt
+├── .github/ISSUE_TEMPLATE/          # 真实问题提交模板
+└── .nojekyll                        # GitHub Pages 直接提供静态文件
+```
+
+## 本地预览
+
+无需安装依赖：
+
+```bash
+python3 -m http.server 4173
+# 打开 http://127.0.0.1:4173/
+```
+
+公开演示不需要登录。问题卡只保存在当前浏览器，除非访问者自行复制、下载或带到 GitHub 提交。
+
+## 参与
+
+- 通过 [GitHub Issues](https://github.com/yanxuecheng/opc-consortium-demo/issues) 提问、报告页面问题或提交真实问题卡。Issue 是公开的，请先删除姓名、电话、地址、病历、账号等敏感信息。
+- 在 [100 个真实问题页面](https://yanxuecheng.github.io/opc-consortium-demo/problems.html) 可以在本地生成问题卡。
+- 如果你希望参与后续共建，请通过 Issues 说明你的能力、可投入时间和愿意先验证的具体问题。
 
 ## 安全边界
 
 这是一个可信小组试用的交互原型，不是生产级交易平台。它没有真实的账号体系、合同、支付托管或审计能力。请勿在演示中录入敏感资料、真实账号、密码或私钥。
 
-本仓库只包含公开演示所需的静态成品文件和文档副本。
+本仓库暂未附开源许可证；公开可读不等于已授予再分发或商业使用许可。

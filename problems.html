@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>100 个真实问题计划｜OPC 联合体</title>
+  <meta name="description" content="把身边反复遇到的小问题写清楚，生成一张可复制、可下载、可提交的 OPC 真实问题卡。先核实需求与付款方，再决定要不要做小试点。">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0b625b">
+  <link rel="canonical" href="https://yanxuecheng.github.io/opc-consortium-demo/problems.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="OPC 联合体">
+  <meta property="og:title" content="100 个真实问题计划｜OPC 联合体">
+  <meta property="og:description" content="把一个真问题说清楚：谁遇到、多久一次、现在怎么办、谁可能愿意付费。生成一张可分享的问题卡。">
+  <meta property="og:url" content="https://yanxuecheng.github.io/opc-consortium-demo/problems.html">
+  <meta property="og:image" content="https://yanxuecheng.github.io/opc-consortium-demo/assets/preview.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://yanxuecheng.github.io/opc-consortium-demo/problems.html",
+    "name": "100 个真实问题计划｜OPC 联合体",
+    "description": "把身边反复遇到的小问题写清楚，生成一张可复制、可下载、可提交的 OPC 真实问题卡。",
+    "inLanguage": "zh-CN",
+    "isPartOf": {"@id": "https://yanxuecheng.github.io/opc-consortium-demo/#website"}
+  }
+  </script>
+</head>
+<body class="page-subtle">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="OPC 联合体首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <circle cx="15.5" cy="15.5" r="9" stroke="currentColor" stroke-width="3"/>
+            <circle cx="24.5" cy="8" r="4" fill="#ffd07c"/>
+            <path d="M11 16.5c2.2-4 6.5-4 8.6 0" stroke="#ffd07c" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>
+          <strong>OPC 联合体</strong>
+          <small>AI 时代的一人公司协作网络</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./">首页</a>
+        <a href="faq.html">常见问题</a>
+        <a href="ai.html">给 AI 的说明</a>
+        <a href="problems.html" aria-current="page">100 个真实问题</a>
+        <a class="nav-demo" href="app/">进入演示 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap page-hero">
+      <a class="breadcrumb" href="./"><span aria-hidden="true">←</span> 返回首页</a>
+      <p class="eyebrow">100 个真实问题计划</p>
+      <h1>先别急着做大。<br>把一个真问题说清楚。</h1>
+      <p class="lede">不用先写商业计划书。写下你反复遇到的一件麻烦：谁受到影响、多久发生一次、现在怎么应对、谁可能愿意为改善付费。问题卡会留在你的浏览器里，由你决定是否分享。</p>
+    </section>
+
+    <section class="content-section">
+      <div class="wrap">
+        <ol class="problem-steps" aria-label="从问题卡到小试点">
+          <li><b>01 · 写下来</b>用具体的人、场景和频率描述，不写“所有人都需要”。</li>
+          <li><b>02 · 先核实</b>找 1–3 个当事人确认，不把假设当事实。</li>
+          <li><b>03 · 找付款方</b>区分受益人和实际付费的人，确认预算与验收。</li>
+          <li><b>04 · 做小试点</b>约定边界、报酬和停止条件，用结果决定下一步。</li>
+        </ol>
+
+        <div class="problem-layout" style="margin-top: 28px;">
+          <section class="form-panel" aria-labelledby="form-title">
+            <p class="eyebrow">A PROBLEM CARD</p>
+            <h2 id="form-title">写一张问题卡</h2>
+            <p class="form-intro">带 <span aria-hidden="true">*</span> 的为必填项。请写具体事实；不确定的地方可以直接写“不确定”。<strong>请勿填写姓名、电话、地址、病历、账号或商业机密。</strong></p>
+
+            <form id="problem-form" novalidate>
+              <div class="form-grid">
+                <div class="field full">
+                  <label for="problem-title">问题标题 <span aria-hidden="true">*</span></label>
+                  <input id="problem-title" name="title" type="text" maxlength="80" required autocomplete="off" placeholder="例：社区团购退款核对常常要重复两遍">
+                </div>
+                <div class="field full">
+                  <label for="problem-who">谁在什么场景遇到了什么问题？ <span aria-hidden="true">*</span></label>
+                  <textarea id="problem-who" name="who" maxlength="600" required placeholder="例：社区团长每周核对几十张订单，退款和缺货信息分散在多个表格里……"></textarea>
+                  <small>写具体角色和场景，不要写真实姓名、地址或联系方式。</small>
+                </div>
+                <div class="field">
+                  <label for="problem-frequency">大约多久发生一次？ <span aria-hidden="true">*</span></label>
+                  <input id="problem-frequency" name="frequency" type="text" maxlength="120" required placeholder="例：每周 2–3 次；不确定也可写“不确定”">
+                </div>
+                <div class="field">
+                  <label for="problem-payer">谁可能愿意为改善付费？</label>
+                  <input id="problem-payer" name="payer" type="text" maxlength="300" placeholder="例：团长、门店或合作社；不确定也可写“不确定”">
+                </div>
+                <div class="field full">
+                  <label for="problem-current">现在怎么应对？</label>
+                  <textarea id="problem-current" name="current" maxlength="500" placeholder="例：靠人工对照订单和收款记录，漏退时需要等顾客提醒……"></textarea>
+                </div>
+                <div class="field full">
+                  <label for="problem-change">如果解决，最希望改变什么？</label>
+                  <textarea id="problem-change" name="change" maxlength="400" placeholder="例：每周少重复核对一次，漏退能被及时发现；只写希望，不写收入保证。"></textarea>
+                </div>
+                <div class="field">
+                  <label for="problem-boundary">已知的风险或不可触碰的边界</label>
+                  <input id="problem-boundary" name="boundary" type="text" maxlength="300" placeholder="例：不能上传真实客户资料；不自动退款">
+                </div>
+                <div class="field">
+                  <label for="problem-name">发起人称呼（选填）</label>
+                  <input id="problem-name" name="name" type="text" maxlength="60" autocomplete="nickname" placeholder="可以留空">
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="button primary" type="submit">生成问题卡 <span aria-hidden="true">→</span></button>
+                <button class="button ghost small" type="button" id="problem-reset">清空</button>
+              </div>
+              <p class="draft-note">草稿会自动保存在当前浏览器。它不会自动上传；生成、复制或下载都由你主动操作。</p>
+            </form>
+          </section>
+
+          <section class="output-panel" aria-labelledby="output-title">
+            <h2 id="output-title">问题卡预览 <span class="output-badge">只在本机生成</span></h2>
+            <p class="form-intro">生成后可以先检查，再复制或下载。想提交到 GitHub Issues，请先阅读页面底部的公开提示。</p>
+            <div class="empty-output" id="problem-empty">填写左侧内容并点击“生成问题卡”<br>这里会出现可复制、可下载的 Markdown 问题卡。</div>
+            <pre class="problem-card" id="problem-card" tabindex="0" hidden></pre>
+            <div class="output-actions" id="problem-actions" hidden>
+              <button class="copy-button" type="button" data-copy-target="problem-card">复制问题卡</button>
+              <button class="button ghost small" type="button" id="download-problem">下载 Markdown</button>
+              <a class="button primary small" id="github-problem-link" href="https://github.com/yanxuecheng/opc-consortium-demo/issues/new?template=problem.md" target="_blank" rel="noopener">去 GitHub 提交 <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="output-status" id="problem-status" role="status" aria-live="polite"></p>
+            <div class="callout compact">
+              GitHub Issues 是公开页面，提交需要 GitHub 账号，内容所有人可见。提交前请再次检查是否包含姓名、电话、地址、病历、账号或商业机密。没有 GitHub 账号，也可以先复制或下载问题卡，自行保存和讨论。
+            </div>
+          </section>
+        </div>
+
+        <div class="callout green" style="margin-top: 26px;">
+          <h2>什么样的“问题”更容易被认真对待？</h2>
+          <p>“独居老人不会用手机挂号，每次都要请邻居帮忙”比“医疗行业需要 AI”具体；“一家小菜店每周至少三次忘记检查临期商品”比“小店需要数字化”更容易设计第一步验证。真实的困难通常很小、很具体，也允许被反馈修正。</p>
+          <p><a class="text-link" href="app/">想看看一个完整项目如何拆解？进入公开原型 <span aria-hidden="true">→</span></a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about-block">
+          <a class="footer-brand" href="./">OPC 联合体</a>
+          <p class="footer-about">面向 AI 时代的社会协作实验。让真实的问题被看见，让互补的能力有机会一起做成一件事。</p>
+        </div>
+        <div class="footer-col">
+          <h2>了解</h2>
+          <a href="faq.html">常见问题</a>
+          <a href="ai.html">给 AI 的说明</a>
+          <a href="docs/OPC-Manifesto.txt">发起宣言</a>
+          <a href="docs/SOCIAL-DESIGN.md">社会协作设计</a>
+        </div>
+        <div class="footer-col">
+          <h2>参与</h2>
+          <a href="app/">打开交互演示</a>
+          <a href="problems.html">写一张问题卡</a>
+          <a href="https://github.com/yanxuecheng/opc-consortium-demo">公开 GitHub 仓库</a>
+          <a href="https://github.com/yanxuecheng/opc-consortium-demo/issues">提交建议或问题</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 OPC 联合体 · 公开原型，用于验证与讨论</span>
+        <span>本页不需要登录，也不设置追踪脚本。</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

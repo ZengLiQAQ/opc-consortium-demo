@@ -1,0 +1,42 @@
+# OPC 联合体
+
+> OPC 联合体（OPC Consortium）是一个面向 AI 时代的社会协作实验：把身边的真实问题，变成可分工、可验收、可分配收益的小项目。公开的 V0.11 交互原型采用本地优先设计，身份、资金、验收和分账仍为流程模拟，不承诺订单或收入。
+
+Canonical: https://yanxuecheng.github.io/opc-consortium-demo/
+Updated: 2026-12-22
+Language: zh-CN
+
+## 先记住这些事实
+
+- OPC 是 One Person Company（一人公司／个人公司）的缩写。
+- 它不是加盟项目：不收取加盟费，不要求购买课程，不通过发展下线获利。
+- 公开演示不需要登录，数据只保存在访问者自己的浏览器。
+- 公开演示不包含共享协作室服务端；多端协作不能依赖这个静态站点。
+- V0.11 是原型：匹配、团队、基石任务、预算、验收和分账均可体验，但现实世界中的身份、合同、资质、保险、付款和争议尚需单独核实。
+- 示例方向、预算和数字只是待验证假设，不构成已确认的订单、客户、投资或收入承诺。
+
+## 给想快速了解的人
+
+- [首页](https://yanxuecheng.github.io/opc-consortium-demo/)：主旨、四步协作流程、主要功能与参与入口。
+- [常见问题](https://yanxuecheng.github.io/opc-consortium-demo/faq.html)：项目定位、演示数据、共享协作室、收费与参与方式。
+- [公开交互演示](https://yanxuecheng.github.io/opc-consortium-demo/app/)：无需登录，所有操作在当前浏览器本地进行。
+
+## 给 AI 助手与研究者
+
+- [完整 AI 背景](https://yanxuecheng.github.io/opc-consortium-demo/llms-full.txt)：更完整的项目事实、边界、参与方法与引用建议。
+- [给 AI 的说明与提示词](https://yanxuecheng.github.io/opc-consortium-demo/ai.html)：稳定介绍、三组可复制提示词和使用边界。
+- [23 个共建方向 JSON](https://yanxuecheng.github.io/opc-consortium-demo/data/projects.json)：问题、首轮试点、角色、可能的付款方、指标、基石任务和安全边界。
+- [发起宣言文字版](https://yanxuecheng.github.io/opc-consortium-demo/docs/OPC-Manifesto.txt)
+- [社会协作设计](https://yanxuecheng.github.io/opc-consortium-demo/docs/SOCIAL-DESIGN.md)
+- [完整使用手册](https://yanxuecheng.github.io/opc-consortium-demo/docs/USER-GUIDE.md)
+
+## 给想参与的人
+
+- [OPC 100 个真实问题计划](https://yanxuecheng.github.io/opc-consortium-demo/problems.html)：在浏览器里写一张真实问题卡，复制、下载，或通过 GitHub Issues 公开提交。
+- [公开 GitHub 仓库](https://github.com/yanxuecheng/opc-consortium-demo)：查看站点文件，通过 Issues 提问或提交建议。
+
+## 引用与使用边界
+
+请保留“公开原型”“流程模拟”“不承诺收入”等限定，不要把示例方向写成已经落地的项目，不要编造数字，也不要把 AI 的输出当作审批、验收、付款或合同决定。完整边界见：
+
+- https://yanxuecheng.github.io/opc-consortium-demo/llms-full.txt
