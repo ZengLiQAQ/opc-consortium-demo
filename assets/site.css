@@ -1823,3 +1823,51 @@ h3 {
     scroll-behavior: auto !important;
   }
 }
+
+/* Validation feature callout */
+.validation-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 22px;
+  padding: 27px 30px;
+  background:
+    radial-gradient(circle at 95% 5%, rgba(255, 210, 124, 0.45), transparent 18rem),
+    linear-gradient(130deg, #fff9ea 0%, #fffdf5 58%, #eef8f2 100%);
+  border: 1px solid #ead8a8;
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(94, 74, 21, 0.06);
+}
+
+.validation-callout .eyebrow {
+  color: #856214;
+}
+
+.validation-callout h3 {
+  margin-bottom: 8px;
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+}
+
+.validation-callout p:last-child {
+  max-width: 46em;
+  margin-bottom: 0;
+  color: #5d5946;
+  font-size: 0.93rem;
+}
+
+.validation-callout .button {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 800px) {
+  .validation-callout {
+    display: block;
+    padding: 24px 22px;
+  }
+
+  .validation-callout .button {
+    width: 100%;
+    margin-top: 17px;
+  }
+}

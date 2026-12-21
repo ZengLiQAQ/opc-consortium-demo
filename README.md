@@ -11,7 +11,7 @@
 | 入口 | 适合做什么 |
 | --- | --- |
 | [首页](https://yanxuecheng.github.io/opc-consortium-demo/) | 用两分钟了解 OPC 的主旨、协作流程、功能与参与方式 |
-| [公开交互演示](https://yanxuecheng.github.io/opc-consortium-demo/app/) | 直接进入 V0.11 原型，体验匹配、项目、组织、基石任务和分账模拟 |
+| [公开交互演示](https://yanxuecheng.github.io/opc-consortium-demo/app/) | 直接进入 V0.11 原型，体验匹配、项目、组织、基石任务、需求验证和分账模拟 |
 | [常见问题](https://yanxuecheng.github.io/opc-consortium-demo/faq.html) | 搞清楚项目边界、数据范围、收费和参与方式 |
 | [给 AI 的说明](https://yanxuecheng.github.io/opc-consortium-demo/ai.html) | 复制稳定介绍和三组提示词，让 AI 帮你读懂、拆解和组队 |
 | [100 个真实问题](https://yanxuecheng.github.io/opc-consortium-demo/problems.html) | 写一张问题卡，生成 Markdown，并决定是否通过 GitHub Issues 公开提交 |
@@ -28,6 +28,7 @@
 ## 演示范围
 
 - 本演示是自包含的静态页面：匹配星系、项目共建、团队与组织排班、基石任务、验收与分账模拟、乡镇试点、社会协作等交互都可以直接体验。
+- 需求验证页可以记录访谈、观察、口头付费意向、实际付费/预付款和反证；它只是浏览器本地的记录与判断工具，不会核验外部事实。
 - 页面中的身份、资金、验收和分账属于流程演练；项目、任务等数据仅保存在当前浏览器，不会上传到服务器。
 - 本演示不启用共享协作室。共享协作、SQLite 持久化和邀请链接需要另外运行完整版中的 `server.py`，不应作为静态文件公开。
 - 真实身份、合同、资质、保险、支付、税务与争议解决不在这个原型中。
