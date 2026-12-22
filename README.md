@@ -40,6 +40,11 @@
 
 ```text
 .
+├── LICENSE                          # 源代码：Apache License 2.0
+├── NOTICE                           # 署名与来源声明
+├── LICENSE-DOCS.md                  # 文档、数据与媒体：CC BY 4.0
+├── CONTRIBUTING.md                  # 参与贡献指南（含隐私与脱敏红线）
+├── DISCLAIMER.md                    # 免责声明与责任边界
 ├── index.html                       # 面向访客的落地页
 ├── faq.html                         # 常见问题（含 FAQPage JSON-LD）
 ├── ai.html                          # 给 AI 的说明与可复制提示词
@@ -78,8 +83,15 @@ python3 -m http.server 4173
 - 在 [100 个真实问题页面](https://yanxuecheng.github.io/opc-consortium-demo/problems.html) 可以在本地生成问题卡。
 - 如果你希望参与后续共建，请通过 Issues 说明你的能力、可投入时间和愿意先验证的具体问题。
 
+## 开源协议与责任边界
+
+- **源代码**：采用 [Apache License 2.0](./LICENSE) 开源，支持自由使用、自托管、修改与二次分发（请保留 `LICENSE` 与 `NOTICE` 署名）。
+- **文档、数据与媒体**：采用 [CC BY 4.0](./LICENSE-DOCS.md) 共享，欢迎署名传播与本地化改编。
+- **参与共建**：请先阅读 [参与贡献指南（CONTRIBUTING.md）](./CONTRIBUTING.md)，严禁提交任何个人敏感隐私信息。
+- **重要免责声明**：本项目仅为开源协作工具与账本格式，不收费、不抽佣、不碰资金池，详情请务必阅读 [免责声明（DISCLAIMER.md）](./DISCLAIMER.md)。
+
 ## 安全边界
 
 这是一个可信小组试用的交互原型，不是生产级交易平台。它没有真实的账号体系、合同、支付托管或审计能力。请勿在演示中录入敏感资料、真实账号、密码或私钥。
 
-本仓库暂未附开源许可证；公开可读不等于已授予再分发或商业使用许可。
+本仓库的许可与责任边界见上文「开源协议与责任边界」；许可范围以 `LICENSE`、`LICENSE-DOCS.md` 文本为准。
